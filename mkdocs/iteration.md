@@ -69,7 +69,7 @@ True
 
 Pandoc elements can be compared. 
 The equality test checks for equality of type, 
-then (recusively if needed) for equality of contents:
+then (recursively if needed) for equality of contents:
 
 ``` pycon
 >>> para = doc[1][0]

@@ -2,7 +2,7 @@
 Design
 ================================================================================
 
-TODO: first step: forget about lazyness and performance.
+TODO: first step: forget about laziness and performance.
 
 Fundamental object: Query. NO, see below
 
@@ -62,7 +62,7 @@ New Take
     |, & and ~ (and/or the or_, and_ and not_ methods?). But not that a
     "filter" method (or __call__) on Elements/Collections could/does work
     as a "and", so multiple args in () could work has a "or" and we merely
-    need a not to be complete (we have a conjonctive normal form).
+    need a not to be complete (we have a conjunctive normal form).
 
   - On an elt or a collection of elements, we can either query using a 
     predicate or filter using a predicate. Query is get everything + filter.

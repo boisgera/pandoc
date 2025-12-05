@@ -132,7 +132,7 @@ Pandoc(Meta, [Block])
 ```
 
 which means that a `Pandoc` instance is defined by an instance of `Meta`
-(the document metadata) and a list of blocks. In our exemple above,
+(the document metadata) and a list of blocks. In our example above,
 the metadata was not very interesting: `Meta({})`. Still, we can make
 sure that this fragment is valid: the `Meta` type signature is
 
@@ -353,7 +353,7 @@ without them.
 -->
 
 
-To mimick closely the original Haskell type hierarchy, we also define aliases 
+To mimic closely the original Haskell type hierarchy, we also define aliases 
 for some Python primitive types. For example, the `Text` type used in the `Str` 
 data constructor is not a custom Pandoc type:
 
