@@ -354,7 +354,9 @@ def write(doc, file=None, format=None, options=None):
         )
         pandoc(options)
 
-    output_bytes = open(output_path, "rb").read()
+    output_file = open(output_path, "rb")
+    output_bytes = output_file.read()
+    output_file.close()
     binary_formats = ["docx", "epub", "epub2", "epub3", "odt", "pdf", "pptx"]
     if format in binary_formats or output_path.endswith(".pdf"):
         output = output_bytes
